@@ -1,0 +1,65 @@
+# Jaydeep Solanki
+
+> Backend developer in Bengaluru, India. Builds backend services, LLM-powered tools, agent skills and packaged command-line tools. Currently an engineering intern at Deloitte and open to full-time roles in backend, AI and developer tools. GitHub: whoisjayd. Last updated 9 December 2026.
+
+Three of the projects below are published as packages: NoteWise and BlazeServe on PyPI, Tallymark on npm. Facts here match the profile README at https://github.com/whoisjayd/whoisjayd.
+
+## Contact and profiles
+
+- [GitHub](https://github.com/whoisjayd): repositories and activity
+- [LinkedIn](https://linkedin.com/in/solanki-jaydeep/): work history
+- [Portfolio](https://jaydeepsolanki.vercel.app/): personal website with project pages
+- [Engineering notes](https://jaydeep.is-a.dev/notes/how-to-shard-a-database): writing on backend topics, for example how to shard a database
+- [Resume (PDF)](https://whoisjayd.github.io/resume/resume.pdf): current resume
+- [X](https://x.com/jaydeepsolankee) and [Peerlist](https://peerlist.io/jaydeepsolanki)
+- Email: contactjaydeepsolanki@gmail.com
+
+## Experience
+
+- Engineering Intern, Deloitte (current)
+- Intern, Ellipsis Infotech, May to June 2025: built an [IoT air conditioning control system](https://github.com/whoisjayd/internship-project-ac-control-iot) with a FastAPI backend, a Next.js dashboard and ESP8266 firmware
+- [Team Dyaus](https://teamdyaus.space), Nirma University's aerospace team: robotics and flight software during college, and mentored the juniors who took over the team's systems
+
+## Packages and main projects
+
+- [NoteWise](https://github.com/whoisjayd/notewise): CLI that turns a YouTube video or playlist into local Markdown study notes, with optional DOCX, HTML and PDF export (v1.8.1, Python 3.11 or newer). Splits videos by chapter, can add quizzes, caches transcripts in SQLite and works with Gemini, OpenAI, Anthropic and Groq through LiteLLM. Tested on Linux, Windows and macOS with a 90% coverage gate. Also ships as standalone binaries and a Docker image. License: MIT with attribution. PyPI: https://pypi.org/project/notewise/
+- [BlazeServe](https://github.com/whoisjayd/blazeserve): file server and CLI for large files, written in Rust (v2.0.0). Resumable downloads and uploads, archive extraction while downloading, a guided menu, background jobs with a live dashboard, checksum verification, self-upgrade, HTTP/2, TLS, ZIP streaming, speed limits, health checks and Prometheus metrics. Installs from PyPI, Cargo or Docker. License: MIT. PyPI: https://pypi.org/project/blazeserve/
+- [Tallymark](https://github.com/whoisjayd/tallymark): privacy-first, cookieless web analytics with no dependencies, as a typed TypeScript library, an HTTP API or a browser script (v0.2.0). Reports include summaries, top values, funnels, sessions, Core Web Vitals and real-time visitors. Adds read-only keys, an event hook and batched writes. Stores: memory, SQLite, PostgreSQL, D1, Turso and Upstash Redis. Runs on Bun, Node, Cloudflare Workers, Vercel, Netlify and Docker. License: AGPL-3.0. npm: https://www.npmjs.com/package/tallymark
+- [Worth a Watch](https://github.com/whoisjayd/worth-a-watch): agent skill that reads a YouTube video's transcript, comments and frames and returns watch, skim or skip with timestamps and an HTML report. Also checks whether a video looks AI-made, rates the soundtrack and exports audio. Python 3.8 or newer, no API key and no packages to install. License: AGPL-3.0. Install with `npx skills add whoisjayd/worth-a-watch`
+- [AC Control IoT](https://github.com/whoisjayd/internship-project-ac-control-iot): office air conditioner control. ESP8266 boards send IR commands over MQTT and accept OTA updates, a FastAPI backend stores state in PostgreSQL, and a Next.js dashboard manages devices and zones
+
+## Competitions
+
+- Finalist, Flipkart GRID 5.0, IIT Madras: [robotic arm](https://github.com/whoisjayd/flipkart-grid-5.0) using YOLOv5, a RealSense camera, inverse kinematics and an Arduino
+- Rank 9, Teknofest 2024, the team's first international competition: model satellite. [Flight software](https://github.com/whoisjayd/teknofest-model-satellite-telemetry) runs on a Raspberry Pi Zero 2W, reads BMP390, BNO055 and TMP117 sensors, tracks flight states from ascent to recovery, logs to CSV and streams telemetry and camera video. The [ground station](https://github.com/whoisjayd/teknofest-model-satellite-gui-telemetry) is a PySide6 desktop app
+- Runner-up, CanSat India: [ground station](https://github.com/whoisjayd/cansat-india-data-visualization-and-control-system), a PyQt5 app that reads live serial telemetry from the CanSat and plots it during flight
+
+## Open source contributions
+
+Merged pull requests:
+
+- [vitali87/code-graph-rag #289](https://github.com/vitali87/code-graph-rag/pull/289): fixed 65 cross-platform test failures and enhanced CI/CD
+- [Clueless-Community/scrape-up #496](https://github.com/Clueless-Community/scrape-up/pull/496): added Flyrobu and Robu search
+- [sharevb/it-tools #179](https://github.com/sharevb/it-tools/pull/179): added an image color inversion tool
+
+## Skills
+
+- Languages: Python, TypeScript, JavaScript, C++, Rust
+- Backend: FastAPI, Flask, Node.js, Express
+- Frontend: Next.js, React, Tailwind
+- Data: PostgreSQL, MongoDB, Redis
+- AI and vision: PyTorch, OpenCV
+- DevOps: Docker, Kubernetes, Prometheus, GitHub Actions, Vercel
+- Embedded: Arduino, Raspberry Pi, ESP32, ESP8266
+
+## Optional
+
+- [GitResume](https://github.com/whoisjayd/gitresume): drafts resume bullets from GitHub repositories with an LLM (archived)
+- [Smart Bulb Dashboard](https://github.com/whoisjayd/control-my-home-bulb): self-hosted PWA that controls a Tasmota bulb over MQTT, with RGB and color-temperature control
+- [Finance Manager](https://github.com/whoisjayd/finance-manager): expense tracking, budgeting and reports web app on Flask and MongoDB, with an admin system and Docker deploy
+- [Remote Screenshot Server](https://github.com/whoisjayd/remote-screenshot-server): desktop screenshots and a live MJPEG stream over HTTPS
+- [LAN File Transfer](https://github.com/whoisjayd/file-transfer): Tkinter app that sends files between computers on a network
+- [IMDb TMDb Movie Scraper](https://github.com/whoisjayd/imdb-tmdb-movie-scraper): Scrapy and Selenium scraper with TMDb enrichment
+- [Flask MongoDB CRUD API](https://github.com/whoisjayd/flask-mongodb-crud-api): user management REST API with bcrypt hashing
+- [Resume Template](https://github.com/whoisjayd/resume): YAML resume rendered with RenderCV and published on GitHub Pages
+- [Bank Management System](https://github.com/whoisjayd/bank-management-system): first project, written in Class 12 with Python and MySQL
